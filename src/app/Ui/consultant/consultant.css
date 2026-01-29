@@ -1,0 +1,111 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+section{
+    background-color: rgb(197, 228, 239);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+h1{
+    font-weight: 400;
+}
+.consultant-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+}
+
+.consultant-text {
+  width: 50%;
+  background-color: rgba(0, 0, 0, 0.077);
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.consultant-text p {
+  color: black; /* override your p color */
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.consultant-image {
+  width: 50%;
+}
+
+.consultant-image img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.consultant-sections {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+}
+
+.consultant-texts {
+  width: 50%;
+  background-color: rgba(0, 0, 0, 0.077);
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.consultant-texts p {
+  color: black; /* override your p color */
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.consultant-images {
+  width: 50%;
+}
+
+.consultant-images img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.consult-us{
+    color: blue;
+    width: 60%;
+    height: 200px;
+    margin: 50px;
+    font-weight: 500;
+    font-size: large;
+    text-align: left;
+    background-color: rgba(205, 228, 236, 0.566);
+}
+.btn btn-primary{
+    border-radius: 10px;
+    
+}
+.contact-btn {
+  background-color: rgb(10, 10, 91);
+  color: #fff;
+  border: none;
+  padding: 14px 36px;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+  background-color: rgb(10, 10, 91);
+}

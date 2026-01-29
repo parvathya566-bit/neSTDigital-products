@@ -1,0 +1,109 @@
+/* Google Font (optional but recommended) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* Base styling */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f9fc;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Heading Section */
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-top: 40px;
+  color: #0a2540;
+}
+
+h2 {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #4a6fa5;
+}
+
+p {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+}
+
+/* Main Image */
+img[alt=""] {
+  display: block;
+  max-width: 800px;
+  width: 90%;
+  margin: 0 auto 50px;
+}
+
+/* Card Group */
+.card-group {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Individual Card */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card Hover Effect */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Card Image */
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Card Body */
+.card-body {
+  padding: 20px;
+}
+
+/* Card Title */
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #0a2540;
+}
+
+/* Card Text */
+.card-text {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .card-group {
+    padding: 20px;
+  }
+}
